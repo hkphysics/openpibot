@@ -11,7 +11,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@earendil-works/pi-coding-agent": "1.5",
+    "@earendil-works/pi-coding-agent": "1.7",
     "express": "5.2.1"
   },
   "allowScripts": {
